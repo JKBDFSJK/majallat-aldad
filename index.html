@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مجلة الضاد — عدد اليوم العالمي للغة العربية</title>
+<meta name="description" content="عدد تفاعلي من متوسطة المشعلية للبنات بنجران بمناسبة اليوم العالمي للغة العربية، يضمّ تحديات لغوية ومسابقات وكنوزًا من الفصحى.">
+<meta name="theme-color" content="#0f5132">
+<meta property="og:title" content="مجلة الضاد">
+<meta property="og:site_name" content="مجلة الضاد">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:type" content="website">
+<meta property="og:description" content="عدد خاص باليوم العالمي للغة العربية من متوسطة المشعلية للبنات بنجران.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0f5132; --green2:#146c43; --deep:#0a3622;
+  --gold:#c9a227; --gold2:#e8cf7a; --cream:#fbf7ee; --paper:#ffffff;
+  --ink:#1f2a24; --muted:#5f6b64; --line:#e7dfcc; --ok:#198754; --bad:#c0392b;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Tajawal',sans-serif;background:var(--cream);color:var(--ink);line-height:1.8;font-size:17px}
+a{color:var(--green2)}
+.pattern{background-color:var(--green);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cg fill='none' stroke='%23c9a227' stroke-opacity='.22' stroke-width='1.2'%3E%3Cpath d='M30 2 L37 23 L58 30 L37 37 L30 58 L23 37 L2 30 L23 23 Z'/%3E%3Ccircle cx='30' cy='30' r='8'/%3E%3C/g%3E%3C/svg%3E")}
+header.hero{color:#fff;padding:22px 18px 40px;text-align:center;position:relative;overflow:hidden}
+.ministry{font-size:13.5px;opacity:.9;line-height:1.6}
+.hero h1{font-family:'Amiri',serif;font-size:clamp(44px,12vw,78px);margin:14px 0 0;color:var(--gold2);line-height:1.2}
+.hero .sub{font-size:clamp(17px,4.6vw,22px);font-weight:700;margin:4px 0 6px}
+.hero .by{font-size:14.5px;opacity:.92}
+.verse{font-family:'Amiri',serif;font-size:19px;margin:16px auto 0;max-width:560px;color:#f4ecd2}
+.count{display:flex;gap:10px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+.count div{background:rgba(255,255,255,.1);border:1px solid rgba(232,207,122,.5);border-radius:14px;padding:8px 12px;min-width:70px}
+.count b{display:block;font-size:26px;color:var(--gold2);line-height:1.2}
+.count span{font-size:12.5px}
+.countlbl{margin-top:10px;font-size:14px;opacity:.9}
+
+nav{position:sticky;top:0;z-index:20;background:var(--deep);box-shadow:0 2px 10px rgba(0,0,0,.15)}
+.navin{display:flex;gap:6px;overflow-x:auto;padding:9px 10px;scrollbar-width:thin;scrollbar-color:var(--gold2) var(--deep);max-width:1140px;justify-content:safe center;margin:auto}
+.navin::-webkit-scrollbar{height:4px}.navin::-webkit-scrollbar-thumb{background:var(--gold2);border-radius:4px}
+nav a{white-space:nowrap;color:#f4ecd2;text-decoration:none;font-size:14.5px;padding:5px 12px;border-radius:999px;border:1px solid rgba(232,207,122,.35)}
+nav a:hover{background:var(--gold);color:var(--deep)}
+.scorebar{display:flex;align-items:center;gap:10px;justify-content:space-between;background:#fff8e1;border-bottom:1px solid var(--line);padding:6px 14px;font-size:14.5px}
+.scorebar .pts{font-weight:800;color:var(--green)}
+.meter{flex:1;height:8px;background:#efe6cc;border-radius:9px;overflow:hidden;max-width:260px}
+.meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--gold),var(--green2));transition:width .5s}
+
+main{max-width:1000px;margin:auto;padding:8px 14px 40px}
+section{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px 18px;margin:22px 0;box-shadow:0 3px 14px rgba(15,81,50,.05);scroll-margin-top:110px}
+h2{font-family:'Amiri',serif;color:var(--green);font-size:30px;margin:0 0 4px;display:flex;align-items:center;gap:10px}
+h2 .ic{font-size:26px}
+.lead{color:var(--muted);margin:0 0 14px;font-size:15.5px}
+.tag{display:inline-block;background:var(--gold);color:var(--deep);font-weight:800;font-size:12.5px;border-radius:999px;padding:1px 10px;margin-inline-start:6px;vertical-align:middle}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.fact{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.fact b{display:block;font-family:'Amiri',serif;font-size:34px;color:var(--green);line-height:1.3}
+.fact span{font-size:14.5px;color:var(--muted)}
+
+.task{display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border:1px solid var(--line);border-radius:14px;margin:8px 0;cursor:pointer;transition:.2s;background:#fff}
+.task input{width:22px;height:22px;accent-color:var(--green);margin-top:4px;flex:none}
+.task .day{font-weight:800;color:var(--green);min-width:62px}
+.task.done{background:#eef7f1;border-color:#b7dcc6}
+.task.done .txt{text-decoration:line-through;color:var(--muted)}
+.msg{margin-top:10px;font-weight:700;color:var(--green)}
+
+.tip{background:linear-gradient(135deg,#fff8e1,#fff);border-right:5px solid var(--gold);border-radius:14px;padding:16px;font-size:18px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.btn{font-family:inherit;font-size:15px;font-weight:700;border:none;border-radius:12px;padding:9px 16px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn.g{background:var(--green);color:#fff}
+.btn.o{background:#fff;color:var(--green);border:1.5px solid var(--green)}
+.btn.w{background:#25D366;color:#fff}
+
+.flip{perspective:900px;height:130px;cursor:pointer}
+.flip .in{position:relative;width:100%;height:100%;transition:transform .6s;transform-style:preserve-3d}
+.flip.on .in{transform:rotateY(180deg)}
+.flip .f,.flip .b{position:absolute;inset:0;border-radius:16px;display:flex;flex-direction:column;align-items:center;justify-content:center;backface-visibility:hidden;padding:10px;text-align:center}
+.flip .f{background:var(--green);color:var(--gold2);font-family:'Amiri',serif;font-size:32px}
+.flip .f small{font-family:'Tajawal';font-size:12.5px;color:#d9e8df}
+.flip .b{background:var(--cream);border:1.5px solid var(--gold);transform:rotateY(180deg);font-size:16.5px;font-weight:700;color:var(--deep)}
+
+.q{border:1px solid var(--line);border-radius:16px;padding:14px;margin:12px 0;background:#fff}
+.q .qt{font-weight:700;margin-bottom:8px}
+.q .qt .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--gold);color:var(--deep);font-size:14px;margin-inline-end:6px}
+.opts{display:grid;gap:8px}
+.opt{font-family:inherit;font-size:16px;text-align:right;background:var(--cream);border:1.5px solid var(--line);border-radius:12px;padding:9px 12px;cursor:pointer;color:var(--ink)}
+.opt:hover:not(:disabled){border-color:var(--green2)}
+.opt.right{background:#e3f3e9;border-color:var(--ok);font-weight:700}
+.opt.wrong{background:#fbe9e7;border-color:var(--bad)}
+.opt:disabled{cursor:default}
+.ex{display:none;margin-top:8px;font-size:15px;color:var(--deep);background:#f4f9f6;border-radius:10px;padding:8px 12px}
+.q.answered .ex{display:block}
+.passage{font-family:'Amiri',serif;font-size:21px;line-height:2;background:var(--cream);border:1px dashed var(--gold);border-radius:16px;padding:16px 18px}
+.result{display:none;text-align:center;background:var(--green);color:#fff;border-radius:16px;padding:16px;margin-top:12px;font-size:18px}
+.result b{color:var(--gold2);font-size:28px}
+
+.idea{background:var(--cream);border:1px solid var(--line);border-radius:16px;padding:14px}
+.idea .e{font-size:30px}
+.idea h3{margin:4px 0;color:var(--green);font-size:18px}
+.idea p{margin:0;font-size:15px;color:var(--muted)}
+
+.badges{display:flex;gap:10px;flex-wrap:wrap}
+.badge{flex:1;min-width:140px;text-align:center;border-radius:16px;padding:12px;border:1.5px dashed var(--line);opacity:.45;filter:grayscale(1);transition:.4s}
+.badge.got{opacity:1;filter:none;border-style:solid;border-color:var(--gold);background:#fff8e1}
+.badge .e{font-size:36px}
+.badge b{display:block;color:var(--green)}
+.badge span{font-size:13px;color:var(--muted)}
+
+.poll label{display:flex;gap:10px;align-items:center;padding:9px 12px;border:1px solid var(--line);border-radius:12px;margin:7px 0;cursor:pointer}
+.poll input{accent-color:var(--green);width:18px;height:18px}
+.bar{height:7px;background:#efe6cc;border-radius:9px;margin-top:4px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--green2)}
+textarea{width:100%;font-family:inherit;font-size:16px;border:1.5px solid var(--line);border-radius:12px;padding:10px;min-height:90px;resize:vertical}
+.note{font-size:13.5px;color:var(--muted);margin-top:8px}
+
+footer{color:#f4ecd2;text-align:center;padding:26px 16px;font-size:14.5px}
+footer .sig{display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin-top:12px}
+footer .sig b{display:block;color:var(--gold2)}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(120px);background:var(--deep);color:#fff;padding:10px 20px;border-radius:999px;font-weight:700;border:1.5px solid var(--gold);transition:.35s;z-index:50;white-space:nowrap}
+.toast.show{transform:translateX(-50%) translateY(0)}
+@media(max-width:680px){
+  h2{flex-wrap:wrap;row-gap:4px;font-size:clamp(23px,6vw,30px);line-height:1.55}
+  .tag{margin-inline-start:0}
+  .toast{white-space:normal;width:max-content;max-width:94vw;text-align:center}
+  .task{display:grid;grid-template-columns:auto 1fr;gap:3px 8px}
+  .task .txt{grid-column:2}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="hero pattern">
+  <div class="ministry">وزارة التعليم · الإدارة العامة للتعليم بمنطقة نجران · متوسطة المشعلية للبنات</div>
+  <h1>مجلة الضّاد</h1>
+  <div class="sub">عددٌ خاص باليوم العالمي للغة العربية</div>
+  <div class="by">إعداد المعلمة: نورة عبدالله الزهراني — مادة لغتي</div>
+  <div class="verse">﴿ إِنَّا أَنزَلْنَاهُ قُرْآنًا عَرَبِيًّا لَّعَلَّكُمْ تَعْقِلُونَ ﴾</div>
+  <div class="count" id="count">
+    <div><b id="cd-d">0</b><span>يوم</span></div>
+    <div><b id="cd-h">0</b><span>ساعة</span></div>
+    <div><b id="cd-m">0</b><span>دقيقة</span></div>
+  </div>
+  <div class="countlbl" id="countlbl">حتى الاحتفال في 18 ديسمبر</div>
+</header>
+
+<nav><div class="navin">
+  <a href="#about">عن اليوم</a>
+  <a href="#challenge">التحدي الأسبوعي</a>
+  <a href="#tip">همسة لغوية</a>
+  <a href="#treasures">كنوز لغتي</a>
+  <a href="#usage">قولي ولا تقولي</a>
+  <a href="#nafs">مهارات نافس</a>
+  <a href="#quiz">مسابقة الضاد</a>
+  <a href="#ideas">ركن الإبداع</a>
+  <a href="#badges">أوسمتي</a>
+  <a href="#feedback">رأيك يهمنا</a>
+</div></nav>
+<div class="scorebar">
+  <span>نقاطي: <span class="pts" id="pts">0</span> / 100</span>
+  <div class="meter"><i id="meter"></i></div>
+  <span id="badgeNow">—</span>
+</div>
+
+<main>
+
+<section id="about">
+  <h2><span class="ic">📜</span> لماذا نحتفل؟</h2>
+  <p class="lead">لمحة عن اليوم العالمي للغة العربية</p>
+  <p>يحتفل العالم في <b>الثامن عشر من ديسمبر</b> من كل عام باليوم العالمي للغة العربية؛ ففي هذا اليوم من عام <b>1973م</b> اعتمدت الجمعية العامة للأمم المتحدة اللغة العربية لغةً رسمية من لغات العمل فيها. وهو فرصة لنتذكّر جمال لغتنا، ونعتزّ بها في حديثنا وكتابتنا.</p>
+  <div class="grid">
+    <div class="fact"><b>28</b><span>حرفًا هجائيًا</span></div>
+    <div class="fact"><b>الضّاد</b><span>لقبٌ تُعرف به العربية</span></div>
+    <div class="fact"><b>6</b><span>لغات رسمية في الأمم المتحدة، العربية إحداها</span></div>
+    <div class="fact"><b>القرآن</b><span>نزل بلسانٍ عربيٍّ مبين</span></div>
+  </div>
+</section>
+
+<section id="challenge">
+  <h2><span class="ic">🏆</span> التحدي الأسبوعي <span class="tag">10 نقاط</span></h2>
+  <p class="lead">أسبوع الفصحى: أنجزي مهمة كل يوم، وعند إكمال الخمس تحصلين على 10 نقاط.</p>
+  <div id="tasks"></div>
+  <div class="msg" id="taskMsg"></div>
+</section>
+
+<section id="tip">
+  <h2><span class="ic">💡</span> همسة لغوية</h2>
+  <div class="tip" id="tipText"></div>
+  <div class="row">
+    <button class="btn o" id="nextTip">همسة أخرى ↻</button>
+    <a class="btn w" id="shareTip" href="#" target="_blank" rel="noopener">مشاركة عبر واتساب</a>
+  </div>
+</section>
+
+<section id="treasures">
+  <h2><span class="ic">💎</span> كنوز لغتي</h2>
+  <p class="lead">كلمات فصيحة جميلة: المسي البطاقة لتعرفي معناها، ثم استعمليها في جملة من إنشائك.</p>
+  <div class="grid" id="flips"></div>
+</section>
+
+<section id="usage">
+  <h2><span class="ic">✍️</span> قولي ولا تقولي <span class="tag">5 نقاط لكل إجابة صحيحة</span></h2>
+  <p class="lead">مواقف من يومك الدراسي: اختاري التعبير الصحيح.</p>
+  <div id="usageQs"></div>
+</section>
+
+<section id="nafs">
+  <h2><span class="ic">📖</span> مهارات نافس: الفهم القرائي <span class="tag">5 نقاط لكل سؤال</span></h2>
+  <p class="lead">اقرئي النص قراءةً متأنية، ثم أجيبي عن الأسئلة.</p>
+  <div class="passage">العربيةُ لغةٌ واسعةُ الصدر، تتّسع ألفاظُها للمعاني الدقيقة؛ فللأسد فيها أسماءٌ كثيرة، وللمطر درجاتٌ يُعرف بها: فأخفُّه الطَّلّ، ثم الرَّذاذ، وأشدُّه الوابِل. وقد حفظها العربُ في أشعارهم وخُطَبهم، ثم نزل بها القرآنُ الكريم فزادها شرفًا وخلودًا. ولا تزال إلى يومنا هذا لغةَ مئات الملايين من الناس، يقرؤون بها ويكتبون ويُبدعون.</div>
+  <div id="nafsQs"></div>
+</section>
+
+<section id="quiz">
+  <h2><span class="ic">🎯</span> مسابقة الضاد <span class="tag">8 أسئلة · 5 نقاط لكل سؤال</span></h2>
+  <p class="lead">اختبري معلوماتك عن لغتك، وستظهر نتيجتك فور الانتهاء.</p>
+  <div id="quizQs"></div>
+  <div class="result" id="quizResult"></div>
+</section>
+
+<section id="ideas">
+  <h2><span class="ic">🎨</span> ركن الإبداع</h2>
+  <p class="lead">أفكار نحتفل بها معًا في المدرسة؛ شاركي في واحدة منها على الأقل.</p>
+  <div class="grid">
+    <div class="idea"><div class="e">🎙️</div><h3>الإذاعة المدرسية</h3><p>فقرات عن فضل العربية، وقصيدة، و«هل تعلمين؟».</p></div>
+    <div class="idea"><div class="e">🖋️</div><h3>معرض الخط العربي</h3><p>اكتبي بيتًا أو حكمة بخط النسخ أو الرقعة وزيّنيها.</p></div>
+    <div class="idea"><div class="e">🎤</div><h3>مسابقة الإلقاء</h3><p>اختاري قصيدة في حب العربية، وألقيها بثقة وتمثيل للمعنى.</p></div>
+    <div class="idea"><div class="e">🌳</div><h3>شجرة الكلمات</h3><p>علّقي على الشجرة ورقةً عليها كلمة فصيحة ومعناها.</p></div>
+    <div class="idea"><div class="e">🗣️</div><h3>ساعة الفصحى</h3><p>نتحدث فيها بالفصحى فقط داخل الفصل، والفائزة الأكثر التزامًا.</p></div>
+    <div class="idea"><div class="e">✉️</div><h3>بطاقة تهنئة</h3><p>صمّمي بطاقة بمناسبة اليوم العالمي للغة العربية وأهديها لمن تحبين.</p></div>
+  </div>
+</section>
+
+<section id="badges">
+  <h2><span class="ic">🎖️</span> أوسمتي</h2>
+  <p class="lead">تُحفظ نقاطك وأوسمتك على جهازك فقط، ولا نطلب اسمك ولا أي بيانات شخصية.</p>
+  <div class="badges">
+    <div class="badge" data-min="30"><div class="e">🌱</div><b>مُحبّة الضاد</b><span>30 نقطة</span></div>
+    <div class="badge" data-min="60"><div class="e">🌟</div><b>سفيرة الفصحى</b><span>60 نقطة</span></div>
+    <div class="badge" data-min="90"><div class="e">👑</div><b>فارسة البيان</b><span>90 نقطة</span></div>
+  </div>
+  <div class="row"><button class="btn o" id="reset">البدء من جديد</button></div>
+</section>
+
+<section id="feedback">
+  <h2><span class="ic">💬</span> رأيك يهمنا</h2>
+  <p class="lead">استطلاع دون أسماء: ما أكثر قسم أعجبك في هذا العدد؟</p>
+  <div class="poll" id="poll"></div>
+  <p style="margin-top:16px;font-weight:700">اقتراحك للعدد القادم:</p>
+  <textarea id="sugg" placeholder="اكتبي اقتراحك هنا…"></textarea>
+  <div class="row"><a class="btn w" id="sendSugg" href="#" target="_blank" rel="noopener">إرسال عبر واتساب</a></div>
+  <div class="note">يظهر لكِ وحدكِ ما اخترتِه في الاستطلاع على هذا الجهاز.</div>
+</section>
+
+</main>
+
+<footer class="pattern">
+  <div>مجلة الضّاد — متوسطة المشعلية للبنات · نجران</div>
+  <div class="sig">
+    <div>المعلمة<b>نوره عبدالله الزهراني</b></div>
+    <div>مديرة المدرسة<b>حياة عطية الزهراني</b></div>
+  </div>
+  <div style="margin-top:14px;font-family:'Amiri',serif;font-size:18px;color:var(--gold2)">لغتي هويتي</div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+const KEY='dad-mag-v1';
+let S={pts:{},tasks:[],answered:{},poll:null};
+try{const r=localStorage.getItem(KEY);if(r)S=Object.assign(S,JSON.parse(r));}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(S));}catch(e){}}
+const $=id=>document.getElementById(id);
+function total(){return Object.values(S.pts).reduce((a,b)=>a+b,0);}
+function toast(t){const el=$('toast');el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('show'),1800);}
+function refresh(){
+  const t=total();$('pts').textContent=t;$('meter').style.width=Math.min(t,100)+'%';
+  let now='—';
+  document.querySelectorAll('.badge').forEach(b=>{const ok=t>=+b.dataset.min;b.classList.toggle('got',ok);if(ok)now=b.querySelector('.e').textContent+' '+b.querySelector('b').textContent;});
+  $('badgeNow').textContent=now;
+}
+function addPts(key,n){if(S.pts[key]!=null)return;const before=total();S.pts[key]=n;save();refresh();
+  if(n>0)toast('أحسنتِ! +'+n+' نقاط');
+  document.querySelectorAll('.badge').forEach(b=>{const m=+b.dataset.min;if(before<m&&total()>=m)setTimeout(()=>toast('🎉 حصلتِ على وسام: '+b.querySelector('b').textContent),1900);});
+}
+
+/* countdown */
+function cd(){
+  const now=new Date();let y=now.getFullYear();
+  let target=new Date(y,11,18);
+  const end=new Date(y,11,19);
+  if(now>=target&&now<end){$('count').style.display='none';$('countlbl').innerHTML='🎉 اليوم هو اليوم العالمي للغة العربية! كل عام ولغتنا بخير';return;}
+  if(now>=end)target=new Date(y+1,11,18);
+  let s=Math.max(0,(target-now)/1000);
+  $('cd-d').textContent=Math.floor(s/86400);$('cd-h').textContent=Math.floor(s%86400/3600);$('cd-m').textContent=Math.floor(s%3600/60);
+}
+cd();setInterval(cd,30000);
+
+/* tasks */
+const tasks=[
+ ['الأحد','اكتبي جملةً تبدأ بـ«أحبُّ لغتي لأنّ…» وعلّقيها في غرفتك.'],
+ ['الاثنين','اقرئي قصيدةً عن العربية بصوتٍ مسموع أمام أسرتك.'],
+ ['الثلاثاء','ابحثي في المعجم عن معنى كلمة جديدة، واستعمليها في جملة.'],
+ ['الأربعاء','تحدّثي بالفصحى عشر دقائق كاملة دون كلمة عامية.'],
+ ['الخميس','اكتبي بطاقة تهنئة باليوم العالمي للغة العربية لصديقتك.']
+];
+const tk=$('tasks');
+tasks.forEach((t,i)=>{
+  const l=document.createElement('label');l.className='task';
+  l.innerHTML='<input type="checkbox"><span class="day">'+t[0]+'</span><span class="txt">'+t[1]+'</span>';
+  const c=l.querySelector('input');c.checked=!!S.tasks[i];l.classList.toggle('done',c.checked);
+  c.onchange=()=>{S.tasks[i]=c.checked;l.classList.toggle('done',c.checked);save();checkTasks();};
+  tk.appendChild(l);
+});
+function checkTasks(){
+  const n=tasks.filter((_,i)=>S.tasks[i]).length;
+  if(n===tasks.length){addPts('challenge',10);$('taskMsg').textContent='🌟 أتممتِ أسبوع الفصحى! بارك الله فيكِ.';}
+  else $('taskMsg').textContent=n?('أنجزتِ '+n+' من '+tasks.length+' مهام، واصلي!'):'';
+}
+checkTasks();
+
+/* tips */
+const tips=[
+ 'لغتكِ مرآةُ فكركِ؛ فكلما اتّسعت مفرداتكِ اتّسع تعبيركِ عن نفسك.',
+ 'اقرئي كل يوم عشر دقائق؛ فالقراءة أقصر طريق إلى لسانٍ فصيح وقلمٍ بليغ.',
+ 'قبل أن تكتبي، رتّبي أفكاركِ: مقدمة تشوّق، وعرض يقنع، وخاتمة تبقى في الذهن.',
+ 'علامات الترقيم ليست زينة؛ فهي تُرشد القارئ إلى مواضع الوقف والسؤال والتعجب.',
+ 'إذا أشكلت عليكِ كلمة فارجعي إلى المعجم؛ فالمعجم صديق الكاتبة الماهرة.',
+ 'تحدّثي بالفصحى ولو قليلًا كل يوم؛ فاللسان يعتاد ما تعوّديه.'
+];
+let ti=Math.floor(Math.random()*tips.length);
+function showTip(){$('tipText').textContent='« '+tips[ti]+' »';
+  $('shareTip').href='https://wa.me/?text='+encodeURIComponent('همسة لغوية بمناسبة اليوم العالمي للغة العربية:\n'+tips[ti]+'\n— مجلة الضّاد، متوسطة المشعلية للبنات');}
+$('nextTip').onclick=()=>{ti=(ti+1)%tips.length;showTip();};showTip();
+
+/* treasures */
+const words=[['السَّغَب','الجوع'],['الوَجَل','الخوف'],['الأَلْمَعِيّ','الذكيّ المتوقّد الذهن'],['الدَّيْجُور','الظلام الشديد'],['السَّجِيَّة','الطبع والخُلُق'],['الهَتُون','السحاب الكثير المطر']];
+const fl=$('flips');
+words.forEach(w=>{const d=document.createElement('div');d.className='flip';
+  d.innerHTML='<div class="in"><div class="f">'+w[0]+'<small>المسي لتعرفي المعنى</small></div><div class="b">'+w[0]+'<br>= '+w[1]+'</div></div>';
+  d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label',w[0]);d.setAttribute('aria-expanded','false');
+  d.onclick=()=>{const open=d.classList.toggle('on');d.setAttribute('aria-expanded',open);d.setAttribute('aria-label',open?w.join('، '):w[0]);};
+  d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();d.click();}};fl.appendChild(d);});
+
+/* question builder */
+function buildQs(container,prefix,list,onAnswer){
+  list.forEach((q,i)=>{
+    const key=prefix+i;
+    const box=document.createElement('div');box.className='q';
+    box.innerHTML='<div class="qt"><span class="n">'+(i+1)+'</span>'+q.q+'</div><div class="opts"></div><div class="ex">'+q.ex+'</div>';
+    const opts=box.querySelector('.opts');
+    q.o.forEach((o,j)=>{const b=document.createElement('button');b.className='opt';b.textContent=o;
+      b.onclick=()=>pick(j);opts.appendChild(b);});
+    function mark(j){
+      box.classList.add('answered');
+      [...opts.children].forEach((b,k)=>{b.disabled=true;if(k===q.a)b.classList.add('right');else if(k===j)b.classList.add('wrong');});
+    }
+    function pick(j){
+      if(S.answered[key]!=null)return;
+      S.answered[key]=j;save();mark(j);
+      addPts(key,j===q.a?5:0);
+      if(j!==q.a)toast('لا بأس، تعلّمنا شيئًا جديدًا');
+      onAnswer&&onAnswer();
+    }
+    if(S.answered[key]!=null)mark(S.answered[key]);
+    container.appendChild(box);
+  });
+}
+
+buildQs($('usageQs'),'u',[
+ {q:'كتبت صديقتك: «سأشارك في الإذاعة غدًا …»',o:['إنشاء الله','إن شاء الله'],a:1,ex:'«إنْ» أداة شرط و«شاء» فعل؛ أما «إنشاء» فمصدر بمعنى البناء والتأليف.'},
+ {q:'وعدتِ معلمتك بالحضور مبكرًا فقلتِ:',o:['سوف لن أتأخرَ','لن أتأخرَ'],a:1,ex:'«سوف» تدخل على المضارع المثبت، فلا تجتمع مع أداة النفي «لن».'},
+ {q:'أخبرتِ أمينة المكتبة بما قرأتِ هذا الأسبوع:',o:['قرأتُ ثلاثَ قصصٍ','قرأتُ ثلاثةَ قصصٍ'],a:0,ex:'الأعداد من 3 إلى 10 تخالف المعدود؛ والمفرد «قصة» مؤنث، فيُذكَّر العدد: ثلاث.'},
+ {q:'كتبتِ على السبورة:',o:['لا يوجد شئ مستحيل','لا يوجد شيء مستحيل'],a:1,ex:'تُكتب الهمزة المتطرفة بعد الياء الساكنة على السطر: شيء.'},
+ {q:'كتبتِ اسم مدرستك على غلاف الدفتر:',o:['مدرسه المشعلية','مدرسة المشعلية'],a:1,ex:'«مدرسة» تنتهي بتاء مربوطة تُنطق تاءً عند الوصل، فلا تُكتب هاءً.'},
+ {q:'كتبتِ في تقرير الإذاعة:',o:['إستمعنا إلى كلمة المديرة','استمعنا إلى كلمة المديرة'],a:1,ex:'همزة «استمع» همزة وصل؛ لأن الفعل خماسي، فلا تُكتب عليها همزة.'}
+]);
+
+buildQs($('nafsQs'),'n',[
+ {q:'الفكرة الرئيسة للنص:',o:['أنواع المطر عند العرب','سعة العربية وشرفها وخلودها','أسماء الأسد في اللغة','تاريخ الخطابة عند العرب'],a:1,ex:'كل جمل النص تخدم فكرة سعة العربية وبقائها، أما المطر والأسد فأمثلة عليها.'},
+ {q:'معنى «واسعة الصدر» في النص:',o:['سريعة الغضب','قليلة الكلمات','تستوعب الكثير من الألفاظ والمعاني','صعبة التعلم'],a:2,ex:'دلّ السياق «تتّسع ألفاظها للمعاني الدقيقة» على المعنى.'},
+ {q:'أشدّ درجات المطر كما ورد في النص:',o:['الطَّلّ','الرَّذاذ','الوابِل','الندى'],a:2,ex:'ورد في النص صراحةً: «وأشدُّه الوابِل».'},
+ {q:'نستنتج من النص أن سبب زيادة شرف العربية:',o:['كثرة أسماء الأسد','نزول القرآن الكريم بها','كثرة المتحدثين بها','حفظها في الخطب فقط'],a:1,ex:'قال النص: «ثم نزل بها القرآن الكريم فزادها شرفًا وخلودًا».'}
+]);
+
+const quiz=[
+ {q:'يُحتفل باليوم العالمي للغة العربية في:',o:['18 ديسمبر','21 فبراير','8 سبتمبر','1 يناير'],a:0,ex:'في 18 ديسمبر من كل عام.'},
+ {q:'سبب اختيار هذا اليوم:',o:['تأسيس أول مجمع لغوي','اعتماد العربية لغةً رسمية في الأمم المتحدة عام 1973م','تأليف أول معجم عربي','افتتاح أول مدرسة'],a:1,ex:'اعتمدت الجمعية العامة للأمم المتحدة العربية لغة رسمية في 18 ديسمبر 1973م.'},
+ {q:'عدد الحروف الهجائية في العربية:',o:['26','27','28','29'],a:2,ex:'من الألف إلى الياء: 28 حرفًا.'},
+ {q:'تُلقّب العربية بلغة:',o:['الظاء','الضاد','الحاء','العين'],a:1,ex:'لأن صوت الضاد من خصائصها المشهورة.'},
+ {q:'صاحب معجم «العين» أول معجم عربي:',o:['سيبويه','ابن منظور','الخليل بن أحمد الفراهيدي','الجاحظ'],a:2,ex:'الخليل بن أحمد الفراهيدي، وهو أيضًا واضع علم العروض.'},
+ {q:'يُنسب إليه وضع أوائل علم النحو:',o:['أبو الأسود الدؤلي','المتنبي','ابن خلدون','الأصمعي'],a:0,ex:'يُنسب إلى أبي الأسود الدؤلي وضع أوائل النحو ونقط الإعراب.'},
+ {q:'إعراب «مجتهدةٌ» في: «الطالبةُ مجتهدةٌ»:',o:['مبتدأ مرفوع','خبر مرفوع','فاعل مرفوع','نعت مرفوع'],a:1,ex:'الجملة اسمية: الطالبةُ مبتدأ، ومجتهدةٌ خبر مرفوع وعلامة رفعه الضمة.'},
+ {q:'جمع كلمة «قصيدة»:',o:['قصيدات فقط','قُصُد','قصائد','أقصاد'],a:2,ex:'جمع التكسير المشهور: قصائد.'}
+];
+function quizDone(){
+  const n=quiz.filter((_,i)=>S.answered['z'+i]!=null).length;if(n<quiz.length)return;
+  const r=quiz.filter((q,i)=>S.answered['z'+i]===q.a).length;
+  const el=$('quizResult');el.style.display='block';
+  el.innerHTML='نتيجتك: <b>'+r+' / '+quiz.length+'</b><br>'+(r===quiz.length?'ممتاز! أنتِ فارسة من فرسان الضاد 👑':r>=6?'رائع! معلوماتك قوية 🌟':r>=4?'جيد، وبالقراءة تزدادين علمًا 📚':'لا بأس، أعيدي قراءة الشروح وستتقنينها 💪');
+}
+buildQs($('quizQs'),'z',quiz,quizDone);quizDone();
+
+/* poll */
+const pollOpts=['التحدي الأسبوعي','كنوز لغتي','قولي ولا تقولي','مهارات نافس','مسابقة الضاد'];
+function drawPoll(){
+  const p=$('poll');p.innerHTML='';
+  pollOpts.forEach((o,i)=>{const l=document.createElement('label');
+    l.innerHTML='<input type="radio" name="poll"'+(S.poll===i?' checked':'')+'><span style="flex:1">'+o+(S.poll===i?'<div class="bar"><i style="width:100%"></i></div>':'')+'</span>'+(S.poll===i?'✔️':'');
+    l.querySelector('input').onchange=()=>{S.poll=i;save();drawPoll();toast('شكرًا لمشاركتك!');};p.appendChild(l);});
+}
+drawPoll();
+function suggLink(){$('sendSugg').href='https://wa.me/?text='+encodeURIComponent('اقتراح لمجلة الضّاد:\n'+($('sugg').value||''));}
+$('sugg').addEventListener('input',suggLink);suggLink();
+
+$('reset').onclick=function(){
+  if(this.dataset.c!=='1'){this.dataset.c='1';this.textContent='اضغطي مرة أخرى للتأكيد';setTimeout(()=>{this.dataset.c='';this.textContent='البدء من جديد';},3000);return;}
+  S={pts:{},tasks:[],answered:{},poll:null};save();location.reload();
+};
+refresh();
+})();
+</script>
+</body>
+</html>
